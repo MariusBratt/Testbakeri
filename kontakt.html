@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <title>Kontakt – Bakeriet Brun & Sprø</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">B</span>
+        <div class="logo-text">
+          <span>Bakeriet Brun & Sprø</span>
+          <small>Håndverk & fersk bakst</small>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Hjem</a>
+        <a href="meny.html">Meny</a>
+        <a href="kontakt.html" class="active">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Kontakt oss</h1>
+        <p>
+          Har du spørsmål om meny, bestilling til selskap eller noe helt annet? Send oss en melding,
+          så svarer vi så fort vi kan.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2>Åpningstider</h2>
+          <p>
+            <strong>Mandag–fredag:</strong> 07:00–17:00<br>
+            <strong>Lørdag:</strong> 08:00–15:00<br>
+            <strong>Søndag:</strong> Stengt
+          </p>
+
+          <h2>Besøk oss</h2>
+          <p>
+            Brunbakken 12<br>
+            0123 Oslo
+          </p>
+
+          <h2>Kontakt</h2>
+          <p>
+            Telefon: 22 22 22 22<br>
+            E-post: <a href="mailto:hei@brunogspro.no">hei@brunogspro.no</a>
+          </p>
+        </div>
+
+        <div class="contact-form-card">
+          <h2>Send en forespørsel</h2>
+          <p class="small-note">
+            Forespørselen sendes til vår e-post. Vi svarer innen 1–2 virkedager.
+          </p>
+          <!-- Merk: form-handling trenger backend – her er det kun frontend/demo -->
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="navn">Navn</label>
+              <input type="text" id="navn" name="navn" placeholder="Ditt navn">
+            </div>
+            <div class="form-group">
+              <label for="epost">E-post</label>
+              <input type="email" id="epost" name="epost" placeholder="din@epost.no">
+            </div>
+            <div class="form-group">
+              <label for="type">Hva gjelder det?</label>
+              <select id="type" name="type">
+                <option>Bestilling til selskap</option>
+                <option>Forespørsel om kaker</option>
+                <option>Bedriftslevering</option>
+                <option>Annet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="melding">Melding</label>
+              <textarea id="melding" name="melding" rows="5" placeholder="Fortell oss litt om hva du trenger..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send melding</button>
+            <p class="form-disclaimer">
+              * Dette er et fiktivt eksempel – skjemaet sender ingen ekte data.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Kart</h2>
+        <p>Du finner oss midt i sentrum – kun få minutter fra kollektivtransport.</p>
+        <div class="map-placeholder">
+          <p>
+            Her kan du legge inn et ekte Google Maps–kart ved å bruke en embed-kode.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Bakeriet Brun & Sprø</strong><br>
+        Brunbakken 12, 0123 Oslo<br>
+        Telefon: 22 22 22 22 · E-post: hei@brunogspro.no
+      </div>
+      <div class="footer-nav">
+        <a href="index.html">Hjem</a>
+        <a href="meny.html">Meny</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© Bakeriet Brun & Sprø – Fiktivt eksempel laget for demonstrasjon.</small>
+    </div>
+  </footer>
+</body>
+</html>
